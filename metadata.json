@@ -1,0 +1,6 @@
+{
+  "name": "AgriWaste AI",
+  "description": "Production platform connecting farmers, agricultural waste processing factories, and lorry drivers with AI waste identification and live GPS pickup tracking.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
